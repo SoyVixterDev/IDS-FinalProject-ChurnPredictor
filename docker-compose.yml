@@ -1,0 +1,11 @@
+services:
+  ids-api:
+    build: .
+    container_name: ids-api
+    ports:
+      - "1983:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - ENV=development
+      - GITHUB_TOKEN=${GITHUB_TOKEN}
